@@ -1049,9 +1049,7 @@ class DiamantExecutor:
                     res.append(self.walkTree(j))
                 self.env[var_name]+=1
             
-            # Note: For loop logic in tree-walkers usually requires internal env updates
-            # I kept your logic but cleaned the variable access
-          
+            
             return res
             return "Loop Executed"
 
